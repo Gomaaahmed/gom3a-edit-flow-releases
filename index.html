@@ -573,7 +573,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
   // Telegram link for "contact us". Leave empty to hide the buttons.
-  var CONTACT_URL = '';
+  var CONTACT_URL = 'https://t.me/gorender_gom3a_bot';
   if (CONTACT_URL) document.querySelectorAll('[data-contact]').forEach(function (a) { a.href = CONTACT_URL; a.hidden = false; });
 
   var T = {
